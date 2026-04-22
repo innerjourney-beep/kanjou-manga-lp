@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>読者限定特典｜感情の基本 特典漫画プレゼント</title>
+  <meta name="description" content="Kindle書籍『感情の基本』読者限定。43ページの特典漫画を無料でプレゼント。メールアドレスだけで受け取れます。">
+  <meta property="og:title" content="読者限定特典｜感情の基本 特典漫画プレゼント">
+  <meta property="og:description" content="本1冊分のボリューム。43ページの特典漫画を読者限定で無料配布中。">
+  <meta property="og:image" content="assets/book-cover.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/book-cover.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bordeaux:     #4a0e1f;
+      --bordeaux-mid: #5c1a2b;
+      --gold:         #c9a96e;
+      --gold-bright:  #d4af37;
+      --offwhite:     #faf7f2;
+      --darkbrown:    #3a2a1f;
+      --midgray:      #7a6a5f;
+      --white:        #ffffff;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--offwhite);
+      color: var(--darkbrown);
+      font-family: 'Noto Sans JP', sans-serif;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* ===== LAYOUT ===== */
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ===== SECTION VARIANTS ===== */
+    .section--bordeaux {
+      background: linear-gradient(160deg, var(--bordeaux) 0%, var(--bordeaux-mid) 100%);
+      color: var(--offwhite);
+      padding: 60px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .section--offwhite {
+      background: var(--offwhite);
+      color: var(--darkbrown);
+      padding: 60px 0;
+    }
+
+    /* section wave divider */
+    .wave-bottom {
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 100%;
+      line-height: 0;
+    }
+
+    .wave-top {
+      position: absolute;
+      top: -2px;
+      left: 0;
+      width: 100%;
+      line-height: 0;
+      transform: rotate(180deg);
+    }
+
+    /* ===== TYPOGRAPHY ===== */
+    .serif { font-family: 'Noto Serif JP', serif; }
+    .en    { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+    .heading--gold {
+      font-family: 'Noto Serif JP', serif;
+      color: var(--gold);
+      font-size: clamp(1.5rem, 5vw, 2rem);
+      line-height: 1.5;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .heading--bordeaux {
+      font-family: 'Noto Serif JP', serif;
+      color: var(--bordeaux);
+      font-size: clamp(1.25rem, 4.5vw, 1.75rem);
+      line-height: 1.55;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .body-text {
+      font-size: clamp(0.95rem, 3vw, 1.05rem);
+      line-height: 2;
+      color: var(--darkbrown);
+    }
+
+    .body-text--white {
+      font-size: clamp(0.95rem, 3vw, 1.05rem);
+      line-height: 2;
+      color: var(--offwhite);
+    }
+
+    .subtext {
+      font-size: 0.8rem;
+      color: var(--midgray);
+    }
+
+    /* ===== SECTION 1: FIRSTVIEW ===== */
+    #section1 {
+      text-align: center;
+    }
+
+    #section1::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 20% 30%, rgba(201,169,110,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 70%, rgba(201,169,110,0.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .fv__label {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(0.7rem, 2.5vw, 0.85rem);
+      letter-spacing: 0.25em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 32px;
+      opacity: 0.9;
+    }
+
+    .fv__book-wrap {
+      margin: 0 auto 40px;
+      width: clamp(160px, 45vw, 240px);
+      position: relative;
+      z-index: 1;
+    }
+
+    .fv__book-wrap img {
+      border-radius: 4px;
+      box-shadow:
+        0 4px 8px rgba(0,0,0,0.3),
+        0 16px 40px rgba(0,0,0,0.45),
+        0 0 0 1px rgba(201,169,110,0.2);
+      width: 100%;
+    }
+
+    .fv__heading {
+      font-family: 'Noto Serif JP', serif;
+      font-size: clamp(1.8rem, 7vw, 2.6rem);
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1.45;
+      letter-spacing: 0.02em;
+      margin-bottom: 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .fv__heading .gold-line {
+      display: block;
+      width: 48px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 12px auto 16px;
+    }
+
+    .fv__sub {
+      font-size: clamp(0.9rem, 3vw, 1rem);
+      color: var(--offwhite);
+      line-height: 2;
+      opacity: 0.9;
+      position: relative;
+      z-index: 1;
+    }
+
+    .fv__scroll {
+      margin-top: 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .fv__scroll span {
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      opacity: 0.7;
+      font-family: 'Cormorant Garamond', serif;
+      text-transform: uppercase;
+    }
+
+    .fv__scroll-arrow {
+      width: 20px;
+      height: 20px;
+      border-right: 2px solid var(--gold);
+      border-bottom: 2px solid var(--gold);
+      transform: rotate(45deg);
+      opacity: 0.6;
+      animation: bounceDown 1.6s ease-in-out infinite;
+    }
+
+    @keyframes bounceDown {
+      0%, 100% { transform: rotate(45deg) translateY(0); opacity: 0.6; }
+      50% { transform: rotate(45deg) translateY(4px); opacity: 1; }
+    }
+
+    /* ===== SECTION 2: EMPATHY ===== */
+    #section2 .section__header {
+      margin-bottom: 32px;
+    }
+
+    #section2 .section__header .en-deco {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    /* ===== COMIC FRAME ===== */
+    .comic-frame {
+      margin: 40px auto;
+      background: var(--white);
+      border: 2px solid rgba(201,169,110,0.3);
+      border-radius: 6px;
+      padding: 12px;
+      box-shadow:
+        0 2px 8px rgba(58,42,31,0.08),
+        0 8px 24px rgba(58,42,31,0.06);
+    }
+
+    .comic-frame img {
+      width: 100%;
+      border-radius: 3px;
+    }
+
+    .comic-frame--wide {
+      width: 100%;
+    }
+
+    .comic-frame--normal {
+      width: 88%;
+    }
+
+    /* ===== DECORATIVE DIVIDER ===== */
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 40px 0;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201,169,110,0.4), transparent);
+    }
+
+    .divider__icon {
+      color: var(--gold);
+      font-size: 0.8rem;
+      font-family: 'Cormorant Garamond', serif;
+      letter-spacing: 0.15em;
+    }
+
+    /* ===== SECTION 3: FEATURE ===== */
+    .volume-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--bordeaux) 0%, var(--bordeaux-mid) 100%);
+      color: var(--offwhite);
+      border-radius: 40px;
+      padding: 10px 24px;
+      margin: 32px 0;
+      font-size: 0.9rem;
+      font-family: 'Noto Serif JP', serif;
+      box-shadow: 0 2px 12px rgba(74,14,31,0.2);
+    }
+
+    .volume-badge__icon {
+      font-size: 1.1rem;
+    }
+
+    /* ===== SECTION 4: WHY FREE ===== */
+    .callout-box {
+      background: linear-gradient(135deg, rgba(74,14,31,0.05) 0%, rgba(201,169,110,0.08) 100%);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      padding: 24px 20px;
+      margin: 32px 0;
+    }
+
+    /* ===== SECTION 5: NEWSLETTER ===== */
+    .newsletter-list {
+      list-style: none;
+      margin-top: 24px;
+    }
+
+    .newsletter-list li {
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(58,42,31,0.08);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: clamp(0.9rem, 3vw, 1rem);
+    }
+
+    .newsletter-list li:last-child {
+      border-bottom: none;
+    }
+
+    .newsletter-list li::before {
+      content: '◆';
+      color: var(--gold);
+      font-size: 0.6rem;
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    /* ===== SECTION 6: CTA ===== */
+    #section6 {
+      text-align: center;
+    }
+
+    .cta__eyebrow {
+      font-size: 0.85rem;
+      color: var(--offwhite);
+      opacity: 0.8;
+      margin-bottom: 24px;
+      letter-spacing: 0.05em;
+    }
+
+    .cta__button {
+      display: inline-block;
+      background: linear-gradient(135deg, #d4b06a 0%, var(--gold) 50%, #b8904a 100%);
+      color: var(--bordeaux);
+      font-family: 'Noto Serif JP', serif;
+      font-size: clamp(1.1rem, 4vw, 1.3rem);
+      font-weight: 700;
+      padding: 18px 52px;
+      border-radius: 10px;
+      text-decoration: none;
+      letter-spacing: 0.05em;
+      box-shadow:
+        0 4px 16px rgba(0,0,0,0.25),
+        inset 0 1px 0 rgba(255,255,255,0.3);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+      min-width: 240px;
+      position: relative;
+    }
+
+    .cta__button:hover,
+    .cta__button:focus {
+      transform: translateY(-2px);
+      box-shadow:
+        0 8px 24px rgba(0,0,0,0.3),
+        inset 0 1px 0 rgba(255,255,255,0.3);
+      filter: brightness(1.06);
+    }
+
+    .cta__button:active {
+      transform: translateY(0);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    }
+
+    .cta__note {
+      margin-top: 16px;
+      font-size: 0.78rem;
+      color: var(--offwhite);
+      opacity: 0.55;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #2a0610;
+      color: rgba(250,247,242,0.45);
+      text-align: center;
+      padding: 32px 20px;
+      font-size: 0.78rem;
+    }
+
+    footer a {
+      color: rgba(201,169,110,0.6);
+      text-decoration: none;
+    }
+
+    /* ===== UTILITIES ===== */
+    .mt-sm  { margin-top: 16px; }
+    .mt-md  { margin-top: 28px; }
+    .mt-lg  { margin-top: 40px; }
+    .mb-sm  { margin-bottom: 16px; }
+    .mb-md  { margin-bottom: 28px; }
+    .text-center { text-align: center; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 640px) {
+      .section--bordeaux,
+      .section--offwhite {
+        padding: 48px 0;
+      }
+
+      .cta__button {
+        display: block;
+        text-align: center;
+        padding: 18px 24px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .comic-frame--normal {
+        width: 82%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== SECTION 1: FIRSTVIEW ===== -->
+  <section class="section--bordeaux" id="section1">
+    <div class="container">
+      <p class="fv__label en">Special Gift for Readers</p>
+
+      <div class="fv__book-wrap">
+        <img
+          src="assets/book-cover.png"
+          alt="潜在意識で失敗する9割の人が知らない 感情の基本"
+          width="240"
+          height="384"
+        >
+      </div>
+
+      <h1 class="fv__heading">
+        本の続きは、<br>漫画で読める。
+        <span class="gold-line"></span>
+      </h1>
+
+      <p class="fv__sub">
+        本1冊分の漫画を、読者限定で。<br>
+        この本を手に取ってくれたあなたに、<br>
+        もう1冊の贈り物です。
+      </p>
+
+      <div class="fv__scroll">
+        <span>Scroll</span>
+        <div class="fv__scroll-arrow"></div>
+      </div>
+    </div>
+
+    <div class="wave-bottom">
+      <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#faf7f2"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2: EMPATHY ===== -->
+  <section class="section--offwhite" id="section2">
+    <div class="container">
+      <div class="section__header">
+        <span class="en-deco">For Readers</span>
+        <h2 class="heading--bordeaux">
+          本を読み終わって、<br>こう感じてませんか？
+        </h2>
+      </div>
+
+      <p class="body-text">
+        「理屈はわかったけど……<br>
+        実際、ネガティブ感情にはどうやって気づけばいいの？」
+      </p>
+
+      <div class="comic-frame comic-frame--normal" style="margin: 36px auto;">
+        <img
+          src="assets/comic-01.jpg"
+          alt="朝の日常シーン「真面目にやってるのに...それでも現実は変わらなかった」"
+          loading="lazy"
+          width="600"
+          height="1000"
+        >
+      </div>
+
+      <p class="body-text mt-md">
+        正直に言うと、わたしが最初そうでした。<br><br>
+        感情を感じきる、気づく、受け取る。<br>
+        言葉としては入ってくるのに、<br>
+        日常のどの瞬間に、何をすればいいのか、<br>
+        体感ではわかりませんでした。<br><br>
+        なので、続きを漫画にしました。
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3: FEATURE ===== -->
+  <section class="section--offwhite" id="section3" style="padding-top: 0;">
+    <div class="container">
+
+      <div class="divider">
+        <span class="divider__icon">◆◆◆</span>
+      </div>
+
+      <span style="font-family:'Cormorant Garamond',serif; font-size:0.75rem; letter-spacing:0.2em; color:var(--gold); text-transform:uppercase; display:block; margin-bottom:10px;">The Story</span>
+      <h2 class="heading--bordeaux">
+        本編では書ききれなかった、<br>「最初の気づき方」の物語。
+      </h2>
+
+      <div class="comic-frame comic-frame--wide mt-lg">
+        <img
+          src="assets/comic-02.jpg"
+          alt="「やっと気づいた...ネガティブ感情だった」気づきの核心ページ"
+          loading="lazy"
+          width="600"
+          height="1000"
+        >
+      </div>
+
+      <p class="body-text mt-md">
+        主人公の女性が、自分のネガティブ感情に<br>
+        最初に気づく瞬間まで——<br><br>
+        概念じゃなく、物語で追いかける43ページ。<br>
+        本1冊分のボリュームです。
+      </p>
+
+      <div class="comic-frame comic-frame--normal" style="margin: 40px auto;">
+        <img
+          src="assets/comic-03.jpg"
+          alt="「待たせてごめんね」インナーチャイルドとの対話"
+          loading="lazy"
+          width="600"
+          height="1000"
+        >
+      </div>
+
+      <div class="text-center">
+        <div class="volume-badge">
+          <span class="volume-badge__icon">📖</span>
+          <span>43ページ・本1冊分のボリューム</span>
+        </div>
+      </div>
+
+      <p class="body-text mt-md">
+        「わかる」だった感覚が、<br>
+        「あ、これだ」に変わる読後感を、<br>
+        ぜひ受け取ってくださいね。
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4: WHY FREE ===== -->
+  <section class="section--offwhite" id="section4" style="padding-top: 0;">
+    <div class="container">
+
+      <div class="divider">
+        <span class="divider__icon">◆◆◆</span>
+      </div>
+
+      <span style="font-family:'Cormorant Garamond',serif; font-size:0.75rem; letter-spacing:0.2em; color:var(--gold); text-transform:uppercase; display:block; margin-bottom:10px;">From the Author</span>
+      <h2 class="heading--bordeaux">
+        正直、これが一番<br>届けたかった部分です。
+      </h2>
+
+      <div class="callout-box mt-md">
+        <p class="body-text">
+          本編よりも視覚で理解しやすくなっています！<br><br>
+          特に感覚派さんは、<br>
+          漫画の方が入りやすいかもしれません^^
+        </p>
+      </div>
+
+      <div class="comic-frame comic-frame--normal" style="margin: 36px auto;">
+        <img
+          src="assets/comic-04.jpg"
+          alt="「感情は、敵じゃなかったのかもしれない」希望への転換シーン"
+          loading="lazy"
+          width="600"
+          height="1000"
+        >
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SECTION 5: NEWSLETTER ===== -->
+  <section class="section--offwhite" id="section5" style="padding-top: 0;">
+    <div class="container">
+
+      <div class="divider">
+        <span class="divider__icon">◆◆◆</span>
+      </div>
+
+      <span style="font-family:'Cormorant Garamond',serif; font-size:0.75rem; letter-spacing:0.2em; color:var(--gold); text-transform:uppercase; display:block; margin-bottom:10px;">Newsletter</span>
+      <h2 class="heading--bordeaux">漫画のあとに届くもの</h2>
+
+      <p class="body-text mt-md">
+        漫画はメルマガに登録後、すぐに届きます。
+      </p>
+
+      <ul class="newsletter-list">
+        <li>登録直後に漫画PDF（43ページ）を自動配信</li>
+        <li>週1〜2回、感情・潜在意識・ブロック外しなどの話を配信</li>
+        <li>次のKindle本の告知もメルマガから先にお知らせ</li>
+        <li>いつでも解除できます</li>
+      </ul>
+
+    </div>
+  </section>
+
+  <!-- ===== SECTION 6: CTA ===== -->
+  <section class="section--bordeaux" id="section6" style="padding-top: 72px; padding-bottom: 72px;">
+    <div class="wave-top">
+      <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#faf7f2"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <p class="cta__eyebrow">▼ メールアドレスだけで登録できます</p>
+
+      <a href="https://my949p.com/p/r/jhpnADRa" class="cta__button">
+        漫画を受け取る
+      </a>
+
+      <p class="cta__note">※ MyAspの登録フォームに移動します</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2026 なるいまい　All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
